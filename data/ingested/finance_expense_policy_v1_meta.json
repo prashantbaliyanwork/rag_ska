@@ -1,0 +1,9 @@
+{
+  "filename": "finance_expense_policy_v1.txt",
+  "file_hash": "35be2bced76efbd7b64fe6d9a7d0765f48a87635217e680b88f49bfd311532c5",
+  "role": "finance",
+  "chunk_count": 9,
+  "ingested_at": "2026-12-14T07:00:58.497372",
+  "embedding_version": "1",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

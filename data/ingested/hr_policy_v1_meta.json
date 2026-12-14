@@ -1,0 +1,9 @@
+{
+  "filename": "hr_policy_v1.txt",
+  "file_hash": "6715e0d1beccb7f07c5d05f22adaa9b099559ac60f9347d11fe6b626f5608b8e",
+  "role": "hr",
+  "chunk_count": 7,
+  "ingested_at": "2026-12-14T07:00:59.009575",
+  "embedding_version": "1",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

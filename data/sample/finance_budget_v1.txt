@@ -1,0 +1,280 @@
+# Finance Department - Budget Process and Guidelines
+
+## 1. Annual Budgeting Process
+
+### 1.1 Budget Calendar
+- **March**: Budget cycle kickoff, guidelines distributed
+- **April**: Department heads submit preliminary budgets
+- **May**: Finance review and consolidation
+- **June**: Executive review and adjustments
+- **July**: Board approval of final budget
+- **August**: Budget allocation to cost centers
+
+### 1.2 Budget Categories
+- Personnel costs (salaries, benefits, bonuses)
+- Operational expenses (office, supplies)
+- Technology and infrastructure
+- Travel and training
+- Marketing and business development
+- Contingency reserves (5-10% of total budget)
+
+### 1.3 Budget Submission Requirements
+- Itemized breakdown by expense category
+- Year-on-year comparison with justification for variances
+- Departmental goals and expected ROI
+- Risk analysis and mitigation strategies
+- Sign-off by department head and cost center manager
+
+---
+
+## 2. Budget Approval Authority
+
+### 2.1 Approval Thresholds
+- **Below Rs. 1 lakh**: Department Manager approval
+- **Rs. 1-5 lakhs**: Department Head approval
+- **Rs. 5-50 lakhs**: VP Finance approval
+- **Rs. 50-1 crore**: CFO approval
+- **Above Rs. 1 crore**: Board approval required
+
+### 2.2 Budget Variance Authority
+- Variance up to 5% within department: Department Head approval
+- Variance 5-10%: VP Finance approval
+- Variance 10-15%: CFO approval
+- Variance above 15%: Board approval required
+
+### 2.3 Budget Freeze
+- Frozen period: Last month of fiscal year
+- No new approvals except for critical operational needs
+- Emergency approvals: CFO + CEO sign-off required
+
+---
+
+## 3. Capital Expenditure (CapEx) Process
+
+### 3.1 CapEx Request Submission
+- Detailed project proposal with business case
+- Cost-benefit analysis and ROI calculation
+- Vendor quotations (minimum 3 quotes for >Rs. 25 lakhs)
+- Timeline and implementation plan
+- Technical specifications and requirements
+
+### 3.2 CapEx Evaluation Criteria
+- Alignment with company strategic goals
+- Expected payback period (should be < 5 years)
+- Impact on operational efficiency
+- Risk assessment and mitigation
+- Availability of budget and financing options
+
+### 3.3 CapEx Thresholds
+- Below Rs. 5 lakhs: Departmental approval
+- Rs. 5-25 lakhs: VP Finance approval
+- Rs. 25-1 crore: Finance Committee approval
+- Above Rs. 1 crore: Board approval
+
+### 3.4 CapEx Depreciation
+- Assets with cost > Rs. 10,000 and life > 1 year capitalized
+- Depreciation policy: Straight-line method
+- Useful life: IT assets (3-5 years), Furniture (5-10 years), Buildings (20-30 years)
+
+---
+
+## 4. Travel Budget and Policy
+
+### 4.1 Travel Approval Authority
+- Day trips within city: Manager approval
+- Overnight travel (1-5 days): Department Head approval
+- Extended travel (5+ days): VP Finance approval
+- International travel: CFO approval
+
+### 4.2 Travel Budget Allocations
+- Sales: 2% of salary budget (variable by region)
+- Operations: 0.5% of operational budget
+- Support functions: 0.3% of salary budget
+
+### 4.3 Travel Expense Categories
+- Flights: Economy class for flights < 6 hours, Business class for > 6 hours (international)
+- Hotels: Budget hotels for tier-2 cities, 3-star hotels for tier-1 cities
+- Meals: Actual expenses up to per-diem limits
+- Transport: Shared cabs/Ola/Uber, train 2-tier AC for distances >400 km
+
+### 4.4 Per-Diem Rates (Daily Allowance)
+- **Tier-1 Cities (Delhi, Mumbai, Bangalore, Hyderabad, Pune)**: Rs. 2,000/day
+- **Tier-2 Cities (Ahmedabad, Jaipur, Lucknow, Chandigarh)**: Rs. 1,500/day
+- **Tier-3 and other cities**: Rs. 1,000/day
+- **International**: USD 150-200/day depending on country
+
+---
+
+## 5. Procurement and Vendor Management
+
+### 5.1 Vendor Selection Process
+- Competitive bidding for contracts > Rs. 50 lakhs
+- Minimum 3 quotes for contracts Rs. 10-50 lakhs
+- Single-vendor quotes acceptable for <Rs. 10 lakhs
+- Vendor evaluation: Price, quality, delivery, support
+
+### 5.2 Procurement Approval Matrix
+- Below Rs. 10 lakhs: Department Manager + Finance
+- Rs. 10-50 lakhs: VP Finance approval
+- Rs. 50-1 crore: Finance Committee approval
+- Above Rs. 1 crore: Board approval
+
+### 5.3 Purchase Order (PO) Requirements
+- Competitive bid comparison
+- Quality and delivery terms defined
+- Payment terms: 30-day net terms standard
+- Early payment discounts considered (ROI calculation)
+
+### 5.4 Vendor Terms and Conditions
+- Payment terms: NET 30, NET 45 (negotiated based on volume)
+- Discount terms: 1% for 15-day early payment (if ROI > cost)
+- Penalty clauses for delayed delivery
+- Quality guarantees and warranty terms
+
+---
+
+## 6. Financial Planning and Forecasting
+
+### 6.1 Monthly Financial Review
+- P&L review against budget and YTD actuals
+- Variance analysis: >10% variance requires explanation
+- Cash flow forecast for next 3 months
+- Identified corrective actions for overages
+
+### 6.2 Quarterly Business Review (QBR)
+- Revenue vs. budget variance
+- Cost efficiency metrics
+- Working capital analysis
+- Dashboard metrics: Revenue growth, cost ratios, cash position
+
+### 6.3 Forecasting Process
+- Monthly actuals tracked and forecast updated
+- Revised forecast: Every month if >5% variance
+- Annual forecast: Updated in mid-year review
+- 3-year rolling forecast for strategic planning
+
+---
+
+## 7. Cost Control Measures
+
+### 7.1 Cost Optimization Initiatives
+- Annual cost reduction target: 2-3% of operational budget
+- Departmental cost reduction goals set by VP Finance
+- Quarterly reviews of optimization progress
+- Incentives for teams achieving cost reduction
+
+### 7.2 Hiring Budget Controls
+- Annual hiring budget linked to revenue growth
+- Hiring approval: VP Finance confirmation of budget availability
+- Salary increases: Capped at 3% unless performance-based
+- New roles: Requires business case with cost justification
+
+### 7.3 Expense Control Policies
+- Personal expenses not reimbursed
+- Alcohol purchase restrictions (business-related only)
+- Equipment purchases: Competitive bidding
+- Subscriptions and software: Annual review and negotiation
+
+### 7.4 Budget Reallocation
+- Within 5% variance: Department Head can reallocate between cost centers
+- Beyond 5%: VP Finance approval required
+- Cannot exceed original budget total
+- Monthly tracking and approval documentation
+
+---
+
+## 8. Cash Management
+
+### 8.1 Cash Reserves Policy
+- Maintain minimum 3 months operating expenses in cash
+- Target range: 3-6 months of operating expenses
+- Excess cash: Invest in short-term securities/FDs
+- Shortfall: Arrange credit lines/bank borrowing
+
+### 8.2 Payment Processing
+- Invoices processed within 48 hours of receipt
+- Payment approval: Amount-based authorization levels
+- Payment method: Bank transfer (ACH), checks for >Rs. 1 crore with dual signature
+- Payment timing: 2-3 days before due date
+
+### 8.3 Advance Payments
+- Advance payments require: Purchase order, vendor agreement, security/guarantee
+- Advance for >Rs. 50 lakhs: Finance Committee approval
+- BG (Bank Guarantee) required for advances >Rs. 25 lakhs
+
+---
+
+## 9. Audit and Compliance
+
+### 9.1 Internal Audit
+- Annual audit plan developed by Finance + Audit Committee
+- Quarterly audit reviews of high-risk areas
+- Audit findings: Corrective actions due within 30 days
+- Follow-up audits: Verify implementation of corrective actions
+
+### 9.2 External Audit
+- Annual statutory audit by certified auditors
+- Audit performed post-fiscal year end
+- Management representation letter signed by CFO and CEO
+- Audit findings: Disclosure in notes to financial statements
+
+### 9.3 Compliance Requirements
+- SOX compliance (if applicable for listed companies)
+- Tax compliance: Monthly, quarterly, annual filings
+- GST compliance: Invoice matching, ITC reconciliation
+- Regulatory disclosures: Timely submission as per requirements
+
+### 9.4 Document Retention
+- Financial records: 7 years minimum retention
+- Invoices and supporting documents: 7 years
+- Audit reports: Permanent retention
+- Payroll records: 3 years
+
+---
+
+## 10. Financial Controls and Authorization
+
+### 10.1 Segregation of Duties
+- No single person can: Request, approve, and process payment
+- Approval and payment sign-off: Separate roles
+- Reconciliation: Independent of transaction processing
+
+### 10.2 Two-Level Authorization
+- Transactions >Rs. 1 lakh: Minimum 2-level approval
+- Level 1: Department Manager
+- Level 2: Finance Manager or above
+
+### 10.3 System Controls
+- Approval workflow in accounting system
+- Authorization limits set by role/designation
+- Audit trail: All changes logged with user, timestamp, reason
+- Monthly reconciliation: Bank statements, GL accounts
+
+---
+
+## 11. Financial Reporting
+
+### 11.1 Monthly Financial Statements
+- P&L statement within 7 days of month-end
+- Balance sheet within 10 days
+- Cash flow statement within 10 days
+- Budget variance report within 5 days
+
+### 11.2 Quarterly Reports
+- Revenue and cost analysis by business unit
+- KPI dashboard: Gross margin, operating margin, cash conversion
+- Shareholder communication: Quarterly business results
+- Investor calls: Guidance on FY performance
+
+### 11.3 Annual Financial Statements
+- Audited financial statements within 60 days of FY end
+- Detailed financial analysis and MD&A (Management Discussion & Analysis)
+- 5-year financial summary
+- Key metrics and ratios: ROE, ROA, profit margin, debt-to-equity
+
+---
+
+## Document Version: 2024-01-10
+## Last Updated: January 10, 2024
+## Role: Finance
+## Related Policies: Finance Expense Policy, Finance Guidelines

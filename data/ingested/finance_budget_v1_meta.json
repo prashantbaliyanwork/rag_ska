@@ -1,0 +1,9 @@
+{
+  "filename": "finance_budget_v1.txt",
+  "file_hash": "265001570d75168ee9e50d1c53a84927fdb1d1f2df8afbf5e1b9a9b4035cad1e",
+  "role": "finance",
+  "chunk_count": 11,
+  "ingested_at": "2026-12-14T07:00:58.252109",
+  "embedding_version": "1",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

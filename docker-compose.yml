@@ -1,0 +1,108 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg15
+    container_name: rag_postgres
+    environment:
+      POSTGRES_USER: rag_user
+      POSTGRES_PASSWORD: rag_password
+      POSTGRES_DB: rag_assistant
+    ports:
+    - 5433:5432
+    volumes:
+    - postgres_data:/var/lib/postgresql/data
+    - ./migrations/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+    networks:
+    - rag_network
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U rag_user -d rag_assistant
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: rag_pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+    ports:
+    - 5050:80
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+    - rag_network
+    volumes:
+    - pgadmin_data:/var/lib/pgadmin
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: rag_backend
+    environment:
+    - LLM_HOST=http://ollama:11434
+    - LLM_MODEL=llama3.2:3b
+    - DATABASE_URL=postgresql://rag_user:rag_password@postgres:5432/rag_assistant
+    - SESSION_TIMEOUT_HOURS=24
+    - HR_API_KEY=hr_key_12345
+    - FINANCE_API_KEY=finance_key_12345
+    - HR_DOCUMENT_PREFIX=hr_
+    - FINANCE_DOCUMENT_PREFIX=finance_
+    - LOG_LEVEL=INFO
+    - LOG_DIR=/app/logs
+    - SYSTEM_PROMPT_FILE=/app/config/system_prompt.txt
+    - API_HOST=0.0.0.0
+    - API_PORT=8003
+    ports:
+    - 8003:8003
+    depends_on:
+      postgres:
+        condition: service_healthy
+      ollama:
+        condition: service_healthy
+    volumes:
+    - ./src:/app/src
+    - ./config:/app/config
+    - ./data:/app/data
+    - ./logs:/app/logs
+    networks:
+    - rag_network
+    command: uvicorn src.main:app --host 0.0.0.0 --port 8003 --reload
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: rag_frontend
+    environment:
+    - VITE_API_BASE_URL=http://localhost:8003
+    ports:
+    - 5174:5174
+    depends_on:
+    - backend
+    networks:
+    - rag_network
+  ollama:
+    image: ollama/ollama:latest
+    container_name: rag_ollama
+    ports:
+    - 11434:11434
+    volumes:
+    - ollama_data:/root/.ollama
+    networks:
+    - rag_network
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - exit 0
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+volumes:
+  postgres_data: null
+  pgadmin_data: null
+  ollama_data: null
+networks:
+  rag_network:
+    driver: bridge

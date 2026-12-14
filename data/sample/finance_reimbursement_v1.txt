@@ -1,0 +1,365 @@
+# Finance Department - Expense and Reimbursement Policy
+
+## 1. Reimbursement Eligibility and Principles
+
+### 1.1 Basic Principles
+- Employees reimburse legitimate business expenses from personal funds
+- Reimbursement is not compensation; employee absorbs initial cost
+- All expenses require supporting documentation and approval
+- Reimbursement processed within 15 days of approval
+
+### 1.2 Eligible Expenses
+- Business travel (flights, hotels, meals, local transport)
+- Office supplies and equipment (approved by department)
+- Client entertainment (pre-approved by manager)
+- Conference and training registrations
+- Postage and shipping (business-related)
+- Professional subscriptions (pre-approved)
+
+### 1.3 Non-Eligible Expenses
+- Personal grooming and clothing
+- Personal entertainment and alcohol (unless client entertainment)
+- Fines, traffic violations, parking violations
+- Personal phone and internet (home office equipment negotiable)
+- Gym memberships and wellness (covered under HR benefits)
+- Gifts and personal shopping
+
+---
+
+## 2. Travel Expense Guidelines
+
+### 2.1 Flight Bookings
+- **Domestic Flights**:
+  - Economy class for flights <6 hours
+  - Business class for flights >6 hours or multiple flights same day
+  - Reimbursement: Actual ticket cost + taxes
+  - Luggage allowance: 1 checked bag (20 kg), 1 carry-on
+  
+- **International Flights**:
+  - Business class for intercontinental (>8 hours)
+  - Economy Plus for <8 hours
+  - Reimbursement: Actual ticket cost + taxes
+  - Luggage allowance: 2 checked bags (23 kg each)
+
+### 2.2 Hotel Accommodations
+- **Hotel Star Ratings by City Tier**:
+  - **Tier-1 Cities**: 3-4 star hotels approved, max Rs. 15,000/night
+  - **Tier-2 Cities**: 3-star hotels approved, max Rs. 10,000/night
+  - **Tier-3 Cities**: 2-3 star hotels approved, max Rs. 7,500/night
+  - **International**: Budget hotels, max USD 200/night
+  
+- **Booking Process**:
+  - Use approved corporate travel portal (preferred rates available)
+  - Manager approval required before booking
+  - Direct corporate rates take precedence over online discounts
+  
+- **Hotel Inclusions**:
+  - Room rent reimbursed
+  - Breakfast included in room charge (if applicable)
+  - Internet charges reimbursed
+  - Business center charges reimbursed (phone calls, printing)
+  
+- **Non-Reimbursable Hotel Charges**:
+  - Minibar and room service (personal items)
+  - Entertainment (movies, games)
+  - Alcohol from minibar
+  - Laundry service (except for stays >7 days)
+
+### 2.3 Meal Expenses
+- **Daily Per-Diem by City Tier**:
+  - **Tier-1 Cities**: Rs. 2,000/day
+  - **Tier-2 Cities**: Rs. 1,500/day
+  - **Tier-3 Cities**: Rs. 1,000/day
+  - **International**: USD 150-200/day (varies by country)
+
+- **Meal Expense Details**:
+  - Per-diem covers breakfast, lunch, and dinner
+  - Actual receipts for meals >Rs. 500 per meal required
+  - Tips limited to 10% of meal cost
+  - Alcohol reimbursement only if client entertainment (pre-approved)
+  
+- **Business Meals**:
+  - Client entertainment meals: Actual cost reimbursed with client list
+  - Team meals (project celebration): Manager pre-approval required
+  - Informal meal costs: Use daily per-diem rate
+
+### 2.4 Local Transportation
+- **Within City Travel**:
+  - Shared cabs/Ola/Uber: Actual fare reimbursed
+  - Personal taxi/auto-rickshaw: Actual fare reimbursed
+  - Personal vehicle mileage: Rs. 15/km (capped at similar public transport cost)
+  
+- **Distance-Based Travel**:
+  - <100 km: Shared cab/auto-rickshaw preferred
+  - 100-400 km: Shared cab or train 2-tier AC
+  - >400 km: Flight preferred, train 1-tier AC acceptable
+  
+- **Non-Reimbursable Transport**:
+  - Premium/luxury cab upgrades (Uber Black, Uber Premium)
+  - Excess parking charges (personal responsibility)
+  - Vehicle repairs/maintenance (personal vehicle)
+
+### 2.5 Travel Duration Limits
+- **Business Travel Approval by Duration**:
+  - Up to 1 week: Department Manager approval
+  - 1-2 weeks: VP approval required
+  - 2-4 weeks: CFO approval required
+  - >4 weeks: Board approval required
+  
+- **Extended Stays** (>7 days):
+  - Hotel laundry services covered
+  - Weekend accommodation covered if Monday meeting scheduled
+  - Cost optimization discussions required after 10 days
+
+---
+
+## 3. Meal and Entertainment Expenses
+
+### 3.1 Client Entertainment
+- **Approval Requirements**:
+  - Pre-approval required for meals >Rs. 2,000 per person
+  - Manager approval for <Rs. 2,000 per person
+  - CFO approval for >Rs. 5,000 per person
+  
+- **Documentation**:
+  - Client name, company, purpose of meeting
+  - Attendees list with organization
+  - Itemized invoice with GST details
+  - Business outcome/decision documented
+  
+- **Spending Limits**:
+  - Alcohol: Max 25% of meal cost, capped at Rs. 1,000/person
+  - Non-vegetarian meal: Max Rs. 2,000/person
+  - Vegetarian meal: Max Rs. 1,500/person
+  - Beverages: Max Rs. 500/person (non-alcoholic), Rs. 1,000/person (alcoholic)
+
+### 3.2 Team Celebrations and Internal Meals
+- **Eligibility**:
+  - Project completion celebration: Approved within budget
+  - Team building meal: Annual budget allocation
+  - Birthday/anniversary meals: Budgeted separately
+  
+- **Approval Process**:
+  - Department Manager approval for <Rs. 10,000
+  - VP approval for Rs. 10,000-50,000
+  - CFO approval for >Rs. 50,000
+  
+- **Cost Limits**:
+  - Per-person cost: Rs. 1,000-2,000 depending on event type
+  - Alcohol budget: 20% of total meal cost
+  - Venue rental: Separate budget approval
+
+### 3.3 Conference Meals and Functions
+- **Conference Registrations**:
+  - Reimbursed at actual cost
+  - Requires HR/manager approval and training budget deduction
+  - Includes conference materials and meals provided during conference
+  
+- **External Speaker/Trainer Meals**:
+  - Reimbursed at actual cost (business meal, pre-approved)
+  - Budget approval required before engagement
+
+---
+
+## 4. Expense Submission and Documentation
+
+### 4.1 Submission Requirements
+- **Timing**: Submit within 30 days of expense incurrence
+- **Late submissions**: Beyond 90 days requires CFO approval
+- **Incomplete submissions**: Rejected; resubmit with full documentation
+
+### 4.2 Required Documentation
+- **For All Expenses**:
+  - Original itemized receipt/invoice
+  - GST invoice for purchases >Rs. 50,000
+  - Business purpose and approval reference
+  - Date, location, and business context
+  
+- **For Travel**:
+  - Flight itinerary and ticket
+  - Hotel confirmation and bill
+  - Travel purpose and attendees
+  
+- **For Meals**:
+  - Restaurant receipt with itemized details
+  - Client/attendee names for entertainment expenses
+  - Business outcome documented
+  
+- **For Equipment/Software**:
+  - Purchase order and quotation
+  - Invoice and delivery confirmation
+  - Business case and approval reference
+
+### 4.3 Digital Submission
+- Submit expenses via expense management system (Expense1, Zoho, SAP)
+- Attach scanned receipts or photos (clear and legible)
+- Complete all required fields: Category, amount, vendor, business purpose
+- Manager approval before HR processing
+- HR verification within 5 business days
+
+### 4.4 Receipt Guidelines
+- Original receipts required (photocopies acceptable if no original)
+- Must show: Vendor name, date, itemized details, amount, payment method
+- For cash expenses <Rs. 500: Expense category and business purpose sufficient (no receipt required)
+- For expenses >Rs. 50,000: GST invoice and IRN (Invoice Reference Number) required
+
+---
+
+## 5. Reimbursement Processing
+
+### 5.1 Approval Workflow
+1. Employee submits expense claim with documentation
+2. Department Manager reviews and approves within 5 days
+3. HR Finance validates documentation and coding
+4. Finance Manager approves for reimbursement
+5. Payment processed within 10 days (bank transfer)
+
+### 5.2 Payment Methods
+- **Standard**: Bank transfer to employee account (1-3 business days)
+- **Advances**: Check for expenses >Rs. 1 lakh (if requested)
+- **Credit card settlements**: Auto-deduction from salary (if corporate card issued)
+
+### 5.3 Approval Thresholds (By Amount)
+- Below Rs. 10,000: Manager + HR Finance approval
+- Rs. 10,000-1 lakh: Manager + Finance Manager approval
+- Rs. 1-10 lakhs: Finance Manager + VP Finance approval
+- Above Rs. 10 lakhs: VP Finance + CFO approval
+
+### 5.4 Special Reimbursement Cases
+- **Reimbursement Advances**: 
+  - Requested 2 weeks before travel
+  - Based on estimated expenses and approved travel plan
+  - Settled within 15 days of travel completion
+  - Excess refunded or deficiency paid by employee
+  
+- **Multiple Reimbursements**: 
+  - Cannot claim same expense twice
+  - Duplicate submissions flagged and rejected
+  - Intentional duplicate claims subject to disciplinary action
+
+---
+
+## 6. Category-Specific Guidelines
+
+### 6.1 Office Supplies and Equipment
+- **Approval Authority**:
+  - Below Rs. 5,000: Department Manager
+  - Rs. 5,000-50,000: VP Department
+  - Rs. 50,000-1 lakh: VP Finance
+  - Above Rs. 1 lakh: CFO
+
+- **Eligible Items**:
+  - Stationery and office supplies
+  - Computer equipment and peripherals
+  - Furniture and fixtures
+  - Software licenses and subscriptions
+  
+- **Non-Eligible Items**:
+  - Personal equipment (personal laptop, phone)
+  - Duplicate equipment without business justification
+
+### 6.2 Professional Development
+- **Training and Courses**:
+  - Reimbursed from training budget
+  - Pre-approval required from manager and HR
+  - Attendance certificate required for reimbursement
+  - Maximum Rs. 1 lakh per employee per year
+  
+- **Certification Exams**:
+  - Exam fee: Reimbursed upon passing
+  - Study materials: Reimbursed with bill
+  - Reimbursement within annual training budget
+
+### 6.3 Subscriptions and Memberships
+- **Professional Memberships**:
+  - Required for job role: Reimbursed in full
+  - Career development: Partial reimbursement (50%)
+  - Annual review and renewal approval required
+  
+- **Software Subscriptions**:
+  - Business-critical: Reimbursed in full
+  - Value to business assessed annually
+  - Unused subscriptions: Cancelled at next renewal
+
+---
+
+## 7. Policy Exceptions and Escalations
+
+### 7.1 Exception Requests
+- Expenses exceeding policy limits require CFO approval
+- Business justification must be documented
+- One-time exceptions considered; pattern of exceptions triggers policy review
+
+### 7.2 Conflict of Interest
+- Employees cannot reimburse expenses for vendors/services they own or benefit from
+- Disclosure required for related-party transactions
+- Ethics Committee review for high-value exceptions
+
+### 7.3 Policy Violations
+- Minor violations (missing receipt <Rs. 500): Warning
+- Significant violations (documentation fraud, ineligible expenses): Disciplinary action
+- Repeated violations: Suspension of reimbursement privileges
+- Intentional fraud: Termination and legal action
+
+---
+
+## 8. Expense Analytics and Audits
+
+### 8.1 Monthly Expense Review
+- Finance team reviews all expenses >Rs. 50,000
+- Trend analysis: Month-on-month and year-on-year comparisons
+- Department-wise spending analysis
+- Identified outliers reviewed with managers
+
+### 8.2 Quarterly Audits
+- Audit 10-15% of all expense claims
+- Focus areas: Documentation completeness, policy compliance, business justification
+- Audit findings reported to CFO and Finance Committee
+- Corrective actions implemented within 30 days
+
+### 8.3 Annual Policy Review
+- Spending trends analyzed
+- Budget guidelines updated based on inflation and usage patterns
+- Policies communicated to all employees
+- Training conducted on updates
+
+---
+
+## 9. Special Circumstances
+
+### 9.1 Relocation Expenses
+- One-time reimbursement for new employee relocation
+- Maximum reimbursement: Based on level and location
+- Requires HR approval and relocation policy compliance
+- Items covered: Moving costs, temporary accommodation, travel
+
+### 9.2 Emergency Expenses
+- Unexpected business expenses during travel or project: Manager pre-approval (via email)
+- Documented and submitted with explanation
+- Reimbursed within 10 business days
+
+### 9.3 Foreign Currency Expenses
+- Reimbursed at exchange rate on date of transaction
+- Original receipt with foreign currency amount required
+- If credit card used: Bank statement as supporting document
+
+---
+
+## 10. Contact and Escalation
+
+### 10.1 Expense Questions
+- Primary: Finance Manager (expense.support@company.com)
+- Escalation: VP Finance (vp.finance@company.com)
+- Complex cases: CFO approval required
+
+### 10.2 Reimbursement Tracking
+- All employees can check expense status in Expense Management System
+- Pending approval: Shows in "Awaiting Approval"
+- Processed: Shows in "Reimbursed" with transaction date
+
+---
+
+## Document Version: 2024-02-20
+## Last Updated: February 20, 2024
+## Role: Finance
+## Related Policies: Finance Budget Process, Finance Guidelines

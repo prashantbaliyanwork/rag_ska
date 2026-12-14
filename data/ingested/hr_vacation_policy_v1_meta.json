@@ -1,0 +1,9 @@
+{
+  "filename": "hr_vacation_policy_v1.txt",
+  "file_hash": "3d1173817d7f73ebf5bdb28856eb0bf934d6f1f05d1af7e9e839fc3c15cc7c3b",
+  "role": "hr",
+  "chunk_count": 13,
+  "ingested_at": "2026-12-14T07:00:59.221800",
+  "embedding_version": "1",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

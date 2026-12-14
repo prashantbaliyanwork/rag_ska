@@ -1,0 +1,9 @@
+{
+  "filename": "finance_reimbursement_v1.txt",
+  "file_hash": "a91004159461739338efea850539ee8f64f3df2a98e91eae0d42d2ac0a0abe1e",
+  "role": "finance",
+  "chunk_count": 11,
+  "ingested_at": "2026-12-14T07:00:58.860897",
+  "embedding_version": "1",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

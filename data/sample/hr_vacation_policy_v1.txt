@@ -1,0 +1,247 @@
+# HR Vacation Policy and Leave Rules
+
+## 1. Annual Leave (Paid Time Off)
+
+### 1.1 Leave Entitlement
+- New employees (Year 1): 15 days annual leave
+- Employees (Years 2-5): 18 days annual leave
+- Employees (5+ years): 21 days annual leave
+- Senior leadership (Director level and above): 25 days annual leave
+
+### 1.2 Leave Accrual
+- Leave is accrued on a monthly basis: 1.25-2.5 days per month depending on level
+- Unused leave can be carried forward to the next calendar year (max 5 days)
+- Carryover beyond 5 days is forfeited at end of calendar year
+
+### 1.3 Leave Request Process
+1. Submit leave request on company portal (minimum 5 days advance notice)
+2. Notify team lead and direct manager
+3. Ensure coverage for critical projects
+4. Manager approval is required
+5. HR confirmation within 2 business days
+
+---
+
+## 2. Sick Leave
+
+### 2.1 Casual Sick Leave
+- Employees are entitled to 10 days of casual sick leave per calendar year
+- No medical certificate required for absences up to 2 consecutive days
+- Medical certificate must be submitted for absences of 3+ consecutive days
+
+### 2.2 Serious Illness Leave
+- Additional 15 days per year for serious medical conditions
+- Requires doctor's certification
+- Can be used for extended treatment or recovery
+- Not applicable for routine medical check-ups
+
+### 2.3 Hospitalization Leave
+- Unlimited leave during hospital admission (supported by medical records)
+- Continuation of salary during hospitalization up to 15 days
+- Beyond 15 days, salary continuation subject to company discretion and policy
+
+---
+
+## 3. Special Leave
+
+### 3.1 Compassionate Leave
+- Up to 5 days for death of immediate family members (spouse, parents, children, siblings)
+- Up to 2 days for extended family (grandparents, aunts, uncles, cousins)
+- Must be taken within 7 days of the death
+- Can be counted separately or against annual leave if exhausted
+
+### 3.2 Maternity Leave
+- 6 months fully paid maternity leave for biological mothers
+- Includes pre-natal and post-natal care
+- Can return to same position or equivalent role
+- Part-time working options available for 3 months post-maternity leave
+
+### 3.3 Paternity Leave
+- 3 months paid paternity leave for biological fathers
+- Can be taken within 1 year of child's birth
+- Flexible scheduling of paternity leave allowed
+
+### 3.4 Adoption Leave
+- 3 months paid adoption leave for adopting parents
+- Applicable for children up to age 5
+- Proof of adoption required
+
+### 3.5 Marriage Leave
+- 7 days leave (5 days paid + 2 days unpaid)
+- Must be taken within 1 month of marriage
+- Wedding card or marriage certificate required
+
+---
+
+## 4. Unpaid Leave
+
+### 4.1 Personal Leave
+- Up to 10 days unpaid personal leave per year
+- Must be requested in advance and approved by manager
+- Cannot exceed 10 consecutive days without special approval
+- Does not impact performance evaluation negatively
+
+### 4.2 Career Break
+- Employees can take unpaid career break up to 1 year
+- Job is not guaranteed; position may be filled
+- Benefits continue for first 3 months only
+- Requires executive approval and written agreement
+
+### 4.3 Sabbatical Leave
+- After 10 years of service: 3 months unpaid sabbatical leave
+- After 15 years of service: 6 months unpaid sabbatical leave
+- Requires advance notice (3+ months) and project completion
+- Benefits continue during sabbatical period
+
+---
+
+## 5. Leave Management Rules
+
+### 5.1 Advance Approval
+- All leave requires advance approval except emergency situations
+- Manager must approve before employee goes on leave
+- Cannot approve leave retroactively except for genuine emergencies
+
+### 5.2 Leave During Probation
+- Probationary employees can take up to 5 days annual leave during 6-month period
+- Sick leave is entitled as per policy
+- Leave beyond entitlement is counted as absence
+
+### 5.3 Leave During Performance Review Period
+- Leave within 15 days before/after review cycle requires special approval
+- Exceptions granted for genuine medical or family emergencies
+- Performance review will be rescheduled if needed
+
+### 5.4 Leave During Critical Projects
+- Leave during project deadlines (last 2 weeks of project) requires VP-level approval
+- Exceptions only for medical emergencies or critical family situations
+
+### 5.5 Remote Work During Leave
+- Employees on leave should not perform work-related activities
+- Reading emails, attending meetings, or responding to messages not permitted
+- If urgent issues arise, employee should contact manager to cut short leave
+
+---
+
+## 6. Leave Encashment and Settlement
+
+### 6.1 Annual Leave Encashment
+- Unused leave can be encashed at the time of resignation/retirement
+- Encashment value: Unused days × (Last drawn salary / 30)
+- Maximum 5 days can be carried to next year; rest is forfeited
+
+### 6.2 Leave on Separation
+- For resignations: Unused leave is encashed and paid within 30 days
+- For termination (cause): Unused leave may be forfeited per HR discretion
+- For retirement: All unused leave is encashed
+
+### 6.3 Leave Advance
+- Employees can request advance leave up to 5 days (against future accrual)
+- Request must be made 2 weeks in advance
+- HR approval required; subject to manager's recommendation
+
+---
+
+## 7. Work-from-Home and Flexible Arrangements
+
+### 7.1 Remote Work Leave
+- Employees can work from home for up to 2 days per week (no leave deduction)
+- Home internet costs are employee's responsibility
+- Core hours are 10 AM - 4 PM IST
+- Availability for meetings and collaboration required
+
+### 7.2 Flexible Working Hours
+- Staggered timing available: 7 AM - 7 PM window
+- Requires manager approval and min. 8-hour presence
+- Must align with team collaboration needs
+
+### 7.3 Sabbatical and Flexible Work
+- Employees on extended leave can request reduced hours upon return
+- Max 3 months at reduced hours (80% FTE)
+- Full-time commitment required after 3 months
+
+---
+
+## 8. Holidays and Festival Breaks
+
+### 8.1 Public Holidays
+- 10-15 national/state public holidays per year (varies by location)
+- Holiday calendar published by Dec 31st each year
+- Employees working on public holiday receive compensatory day off
+
+### 8.2 Festival Holidays
+- Employees entitled to festival holidays as per their religious/cultural preference
+- Up to 3 self-selected festival holidays per year
+- Subject to operational requirements and manager approval
+
+### 8.3 Year-End Mandatory Break
+- 3-5 days year-end mandatory company break (Dec 24-27)
+- All employees (except critical roles) must take this break
+- Does not count against annual leave quota
+
+---
+
+## 9. Leave Approval Process and Escalation
+
+### 9.1 Approval Hierarchy
+1. Direct Manager: Approves leaves up to 5 days
+2. Department Head: Approves leaves of 5-10 days
+3. VP/AVP: Approves leaves of 10+ days or during critical periods
+4. HR Director: Approves extended leaves, sabbaticals, career breaks
+
+### 9.2 Leave Denial Reasons
+- Insufficient approval notice
+- Critical project deadlines
+- Insufficient team coverage
+- Probation period restrictions
+- Violation of leave policy
+- Pending disciplinary action
+
+### 9.3 Appeal Process
+- Employees can appeal leave denial to HR Manager
+- HR Manager + Department Head + Employee meet to discuss
+- Decision is final after appeal
+
+---
+
+## 10. Compliance and Tracking
+
+### 10.1 Leave Tracking System
+- All leave tracked in company HR system (accessible via employee portal)
+- Real-time leave balance visible to employees
+- Monthly leave reports generated for managers
+
+### 10.2 Leave Documentation
+- Approved leave is documented in employee records
+- Leave cannot be altered retroactively
+- Audit trail maintained for compliance
+
+### 10.3 Policy Compliance
+- Violations of leave policy may result in disciplinary action
+- Excessive unapproved absences may lead to termination
+- Policy changes communicated 30 days in advance
+
+---
+
+## 11. Special Circumstances
+
+### 11.1 Natural Disasters and Emergencies
+- In case of natural disasters or national emergencies, special leave arrangements
+- Decision made on case-by-case basis
+- HR + Executive decision required
+
+### 11.2 Compassionate Leave Extensions
+- Beyond 5 days compassionate leave, can use annual/sick leave or unpaid leave
+- HR can grant additional paid leave in exceptional circumstances
+
+### 11.3 Medical Certifications
+- Requires medical certificate from registered practitioner
+- Certificate must include diagnosis, duration, and work restrictions
+- If certificate is doubtful, company can ask for second opinion (at company cost)
+
+---
+
+## Document Version: 2024-02-15
+## Last Updated: February 15, 2024
+## Role: HR
+## Related Policies: HR Policy, HR Benefits Guide

@@ -1,0 +1,9 @@
+{
+  "filename": "finance_guidelines_v1.txt",
+  "file_hash": "8742b2c389dbdbdd792bf1206f928345202d15c09f091b4c02abb61e1a4b42c3",
+  "role": "finance",
+  "chunk_count": 8,
+  "ingested_at": "2026-12-14T07:00:58.649120",
+  "embedding_version": "1",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

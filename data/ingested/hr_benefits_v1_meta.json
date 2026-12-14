@@ -1,0 +1,9 @@
+{
+  "filename": "hr_benefits_v1.txt",
+  "file_hash": "175b2abf37bbd6d5ad66a95bdfa904cc972b12036140e5d8b764d4b4dd578ab0",
+  "role": "hr",
+  "chunk_count": 7,
+  "ingested_at": "2026-12-14T07:00:58.933275",
+  "embedding_version": "1",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}
