@@ -64,8 +64,8 @@ class VectorStore:
                 (chunk_id, document_id, section_title, content, embedding, 
                  document_prefix, allowed_roles, version, is_active, metadata)
                 VALUES 
-                (:chunk_id, :document_id, :section_title, :content, :embedding::vector,
-                 %(document_prefix)s, %(allowed_roles)s, :version, TRUE, :metadata::jsonb)
+                (:chunk_id, :document_id, :section_title, :content, CAST(:embedding AS vector),
+                 :document_prefix, :allowed_roles, :version, TRUE, CAST(:metadata AS jsonb))
                 ON CONFLICT (chunk_id) DO UPDATE SET
                     section_title = EXCLUDED.section_title,
                     content = EXCLUDED.content,
@@ -193,8 +193,7 @@ class VectorStore:
             # Convert embedding to string format for pgvector
             embedding_str = "[" + ",".join(str(x) for x in query_embedding) + "]"
             
-            # Build dynamic query with proper parameter binding
-            # Note: We use %(embedding)s for PostgreSQL parameter binding
+            # Build dynamic query with proper SQLAlchemy parameter binding
             query_text = """
                 SELECT 
                     chunk_id,
@@ -203,8 +202,8 @@ class VectorStore:
                     content,
                     version,
                     document_prefix,
-                    embedding <-> %(embedding)s::vector AS distance,
-                    1 - (embedding <-> %(embedding)s::vector) / 2 AS similarity_score
+                    embedding <-> CAST(:embedding AS vector) AS distance,
+                    1 - (embedding <-> CAST(:embedding AS vector)) / 2 AS similarity_score
                 FROM document_chunks
                 WHERE is_active = TRUE
             """
@@ -216,18 +215,18 @@ class VectorStore:
             
             # Add document_prefix filter if provided
             if document_prefix:
-                query_text += " AND document_prefix = %(document_prefix)s"
+                query_text += " AND document_prefix = :document_prefix"
                 params["document_prefix"] = document_prefix
             
             # Add allowed_roles filter if provided
             if allowed_roles:
-                query_text += " AND allowed_roles && %(allowed_roles)s"
+                query_text += " AND allowed_roles && :allowed_roles"
                 params["allowed_roles"] = allowed_roles
             
             # Order by distance and limit
             query_text += """
                 ORDER BY distance ASC
-                LIMIT %(top_k)s
+                LIMIT :top_k
             """
             
             result = db.execute(text(query_text), params).fetchall()
@@ -262,11 +261,13 @@ class VectorStore:
         Returns:
             List of dictionaries with chunk information and scores
         """
-        # Get document prefix for the role
+        # Get document prefix for the role (stored without trailing underscore, e.g. "hr")
         document_prefix = settings.get_document_prefix(role)
         
         if not document_prefix:
             raise ValueError(f"Unknown role: {role}")
+        
+        document_prefix = document_prefix.rstrip("_")
         
         # Search with role-based filtering
         results = VectorStore.search_by_similarity(
@@ -499,11 +500,13 @@ class VectorStore:
             List of chunk dictionaries with full metadata
         """
         try:
-            # Get document prefix for the role
+            # Get document prefix for the role (stored without trailing underscore, e.g. "hr")
             document_prefix = settings.get_document_prefix(role)
             
             if not document_prefix:
                 raise ValueError(f"Unknown role: {role}")
+            
+            document_prefix = document_prefix.rstrip("_")
             
             query = text("""
                 SELECT 
@@ -517,7 +520,7 @@ class VectorStore:
                     is_active,
                     metadata
                 FROM document_chunks
-                WHERE document_prefix = %(document_prefix)s
+                WHERE document_prefix = :document_prefix
             """)
             
             if is_active_only:
@@ -533,7 +536,7 @@ class VectorStore:
                         is_active,
                         metadata
                     FROM document_chunks
-                    WHERE document_prefix = %(document_prefix)s AND is_active = TRUE
+                    WHERE document_prefix = :document_prefix AND is_active = TRUE
                 """)
             
             results = db.execute(query, {"document_prefix": document_prefix}).fetchall()

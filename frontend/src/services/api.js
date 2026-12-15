@@ -183,6 +183,15 @@ export const listSessions = async (apiKey) => {
   return sessionService.listSessions(apiKey)
 }
 
+export const listAuditLogs = async (apiKey, limit = 50) => {
+  const response = await api.get(`/api/v1/sessions/audit-logs?limit=${limit}`, {
+    headers: {
+      'Authorization': `Bearer ${apiKey}`,
+    },
+  })
+  return response.data || []
+}
+
 /**
  * Validates API key format
  */

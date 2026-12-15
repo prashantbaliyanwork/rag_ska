@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import CitationDisplay from './CitationDisplay';
 
 export default function ChatComponent({ messages = [], onSendMessage, isLoading = false, error = null }) {
   const [inputValue, setInputValue] = useState('');
@@ -35,7 +36,7 @@ export default function ChatComponent({ messages = [], onSendMessage, isLoading 
   };
 
   return (
-    <div className="flex flex-col h-screen bg-gray-50">
+    <div className="flex flex-col h-full bg-gray-50">
       {/* Header */}
       <div className="bg-white border-b border-gray-200 shadow-sm p-4">
         <h1 className="text-2xl font-bold text-gray-900">Chat</h1>
@@ -66,16 +67,21 @@ export default function ChatComponent({ messages = [], onSendMessage, isLoading 
             {messages.map((msg, index) => (
               <div key={index} className={`flex ${msg.sender === 'User' ? 'justify-end' : 'justify-start'}`}>
                 <div
-                  className={`max-w-xs lg:max-w-md px-4 py-3 rounded-lg ${
+                  className={`px-4 py-3 rounded-lg ${
                     msg.sender === 'User'
-                      ? 'bg-indigo-600 text-white rounded-br-none'
-                      : 'bg-white text-gray-900 border border-gray-200 rounded-bl-none'
+                      ? 'max-w-xs lg:max-w-md bg-indigo-600 text-white rounded-br-none'
+                      : 'max-w-xs lg:max-w-2xl bg-white text-gray-900 border border-gray-200 rounded-bl-none shadow-sm'
                   }`}
                 >
                   <p className={`text-xs ${msg.sender === 'User' ? 'text-indigo-100' : 'text-gray-500'} mb-1`}>
                     {msg.sender} {msg.timestamp ? `• ${formatTimestamp(msg.timestamp)}` : ''}
                   </p>
-                  <p className="break-words">{msg.text}</p>
+                  <p className="break-words whitespace-pre-wrap">{msg.text}</p>
+                  {msg.sender === 'Assistant' && msg.citations && msg.citations.length > 0 && (
+                    <div className="mt-3 pt-3 border-t border-gray-200">
+                      <CitationDisplay citations={msg.citations} />
+                    </div>
+                  )}
                 </div>
               </div>
             ))}

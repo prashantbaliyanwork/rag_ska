@@ -52,6 +52,7 @@ services:
     - LOG_LEVEL=INFO
     - LOG_DIR=/app/logs
     - SYSTEM_PROMPT_FILE=/app/config/system_prompt.txt
+    - CONFIDENCE_THRESHOLD=0.3
     - API_HOST=0.0.0.0
     - API_PORT=8003
     ports:

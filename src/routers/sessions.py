@@ -10,6 +10,7 @@ from typing import Optional, List
 from src.services.auth import verify_api_key
 from src.db.database import get_db
 from src.db.session_store import SessionStore
+from src.db.access_policy import AccessPolicyDB
 
 logger = logging.getLogger(__name__)
 router = APIRouter()
@@ -21,6 +22,8 @@ class SessionInfo(BaseModel):
     created_at: Optional[str] = None
     last_activity: Optional[str] = None
     is_active: bool
+    title: Optional[str] = None
+    turn_count: int = 0
 
 class Turn(BaseModel):
     """Conversation turn"""
@@ -34,6 +37,48 @@ class SessionHistory(BaseModel):
     role: str
     created_at: Optional[str] = None
     conversation_history: List[Turn] = []
+
+@router.get("/audit-logs")
+async def list_audit_logs(
+    limit: int = 50,
+    role: str = Depends(verify_api_key),
+):
+    """List recent audit logs for the authenticated role from /app/logs/audit.log"""
+    import json
+    import os
+
+    log_path = os.path.join(os.getenv("LOG_DIR", "/app/logs"), "audit.log")
+    if not os.path.exists(log_path):
+        return []
+
+    entries = []
+    try:
+        with open(log_path, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    item = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                if item.get("role") == role:
+                    entries.append({
+                        "id": len(entries) + 1,
+                        "timestamp": item.get("timestamp"),
+                        "role": item.get("role"),
+                        "operation": item.get("event_type", "/chat"),
+                        "decision": item.get("status", "unknown"),
+                        "reason": item.get("query_summary") or item.get("error_message"),
+                    })
+        entries.reverse()
+        return entries[:limit]
+    except Exception as e:
+        logger.error(f"Error listing audit logs: {e}", exc_info=True)
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail="Failed to list audit logs"
+        )
 
 @router.get("/{session_id}", response_model=SessionHistory)
 async def get_session(
@@ -140,7 +185,9 @@ async def list_sessions(
                 role=s["role"],
                 created_at=s["created_at"].isoformat() if s.get("created_at") else None,
                 last_activity=s["last_activity"].isoformat() if s.get("last_activity") else None,
-                is_active=s.get("is_active", True)
+                is_active=s.get("is_active", True),
+                title=s.get("title"),
+                turn_count=s.get("turn_count", 0),
             )
             for s in sessions
         ]

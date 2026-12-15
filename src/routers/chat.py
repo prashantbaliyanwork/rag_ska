@@ -14,6 +14,7 @@ from uuid import uuid4
 from src.services.auth import verify_api_key
 from src.db.database import get_db
 from src.db.session_store import SessionStore, SessionModel
+from src.db.access_policy import AccessPolicyDB
 from src.services.agent import LangGraphAgent
 from src.services.logger import get_audit_logger
 from src.models.session import AnswerResponse, Citation as SessionCitation
@@ -26,6 +27,7 @@ class ChatRequest(BaseModel):
     """Chat request payload"""
     question: str
     session_id: Optional[str] = None
+    is_eval: bool = False
 
 class Citation(BaseModel):
     """Citation reference"""
@@ -102,11 +104,11 @@ async def chat(
             for turn in turns:
                 conversation_history.append({
                     "role": "user",
-                    "content": turn.query
+                    "content": getattr(turn, "user_query", None) or getattr(turn, "query", "")
                 })
                 conversation_history.append({
                     "role": "assistant",
-                    "content": turn.answer
+                    "content": getattr(turn, "agent_answer", None) or getattr(turn, "answer", "")
                 })
             
             turn_number = len(turns) + 1
@@ -118,7 +120,7 @@ async def chat(
                 db=db,
                 session_id=session_id,
                 role=role,
-                metadata={"created_via": "chat_endpoint"}
+                metadata={"created_via": "eval" if request.is_eval else "chat_endpoint"}
             )
             turn_number = 1
         

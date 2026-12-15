@@ -140,17 +140,24 @@ class SessionStore:
             sessions = db.query(SessionModel).filter(
                 SessionModel.role == role,
                 SessionModel.is_active == True
-            ).all()
-            return [
-                {
+            ).order_by(SessionModel.last_activity.desc()).all()
+            results = []
+            for s in sessions:
+                meta = getattr(s, "session_metadata", None) or getattr(s, "metadata", None) or {}
+                if isinstance(meta, dict) and meta.get("created_via") == "eval":
+                    continue
+                history = s.conversation_history or []
+                first_query = history[0].get("query") if history and isinstance(history[0], dict) else None
+                results.append({
                     "session_id": s.session_id,
                     "role": s.role,
                     "created_at": s.created_at,
                     "last_activity": s.last_activity,
-                    "is_active": s.is_active
-                }
-                for s in sessions
-            ]
+                    "is_active": s.is_active,
+                    "title": first_query[:60] if first_query else None,
+                    "turn_count": len(history),
+                })
+            return results
         except Exception as e:
             logger.error(f"✗ Error listing sessions: {e}", exc_info=True)
             return []

@@ -125,11 +125,11 @@ class LangGraphAgent:
         if not state.is_confident:
             self._state_rewrite(state)
             # Retrieve again with rewritten query
-            self._state_retrieve(state)
+            self._state_retrieve(state, query_override=state.rewritten_query)
             self._state_evaluate(state)
         
-        # State 4: Generate
-        if state.retrieved_chunks:
+        # State 4: Generate only if we have confident relevant chunks
+        if state.retrieved_chunks and state.is_confident:
             self._state_generate(state)
         else:
             # State 5: Refuse
@@ -152,17 +152,19 @@ class LangGraphAgent:
         
         return response
     
-    def _state_retrieve(self, state: AgentState) -> None:
+    def _state_retrieve(self, state: AgentState, query_override: Optional[str] = None) -> None:
         """
         Retrieve relevant document sections
         
         Args:
             state: Current agent state (modified in-place)
+            query_override: Optional rewritten query to use instead of state.query
         """
-        logger.debug(f"[State: Retrieve] query='{state.query[:50]}...'")
+        active_query = query_override or state.query
+        logger.debug(f"[State: Retrieve] query='{active_query[:50]}...'")
         
         # Sanitize query
-        state.sanitized_query = sanitize_input(state.query)
+        state.sanitized_query = sanitize_input(active_query)
         
         try:
             # Call retrieval pipeline with db session
@@ -184,6 +186,8 @@ class LangGraphAgent:
         
         except Exception as e:
             logger.error(f"Retrieval failed: {e}")
+            if self.db is not None:
+                self.db.rollback()
             state.retrieved_chunks = []
             state.relevance_scores = []
     
@@ -307,14 +311,30 @@ Answer (cite sources using [Document: X, Section: Y, Version: Z] format):"""
     
     def _state_refuse(self, state: AgentState) -> None:
         """
-        Refuse to answer if no relevant documents
-        
-        Args:
-            state: Current agent state (modified in-place)
+        Refuse to answer if no relevant documents are found, distinguishing
+        cross-capability (other role's domain) vs missing information.
         """
-        logger.debug(f"[State: Refuse] No relevant content found")
-        
-        state.answer = "I don't know"
+        logger.debug("[State: Refuse] No relevant content found")
+
+        q = (state.query or "").lower()
+        finance_keywords = ("expense", "budget", "reimbursement", "finance", "invoice", "receipt", "travel cost")
+        hr_keywords = ("remote work", "vacation", "pto", "leave", "benefit", "health insurance", "hr ", "onboarding")
+
+        is_cross_capability = (
+            (self.role == "hr" and any(k in q for k in finance_keywords))
+            or (self.role == "finance" and any(k in q for k in hr_keywords))
+        )
+
+        if is_cross_capability:
+            state.answer = (
+                "I don't know, as this appears to be a cross-capability question "
+                "outside your role's accessible documents."
+            )
+        else:
+            state.answer = (
+                "I don't know, as the requested information is not present in "
+                "the accessible documents."
+            )
         state.citations = []
         state.confidence = 0.0
 

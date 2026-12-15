@@ -147,9 +147,10 @@ class RetrieverPipeline:
             filter_start = time.time()
             
             # Verify role filtering is applied (double-check)
+            expected_prefix = (settings.get_document_prefix(role) or "").rstrip("_")
             filtered_results = [
                 result for result in semantic_results
-                if result.get("document_prefix") == settings.get_document_prefix(role)
+                if (result.get("document_prefix") or "").rstrip("_") == expected_prefix
             ]
             
             stage_timings["filtering"] = int((time.time() - filter_start) * 1000)
@@ -195,9 +196,10 @@ class RetrieverPipeline:
             stage_timings["reranking"] = int((time.time() - rerank_start) * 1000)
             counts["final_results"] = len(final_results)
             
+            top_score = f"{final_results[0]['relevance_score']:.3f}" if final_results else "N/A"
             logger.info(
                 f"Final reranked results: {len(final_results)} "
-                f"(top score: {final_results[0]['relevance_score']:.3f if final_results else 'N/A'})"
+                f"(top score: {top_score})"
             )
             
             # Stage 5: Format Results with Metadata

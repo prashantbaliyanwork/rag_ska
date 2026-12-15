@@ -72,10 +72,10 @@ export default function SessionSelector({ sessions = [], onSelectSession, onCrea
                   <div className="flex items-start justify-between">
                     <div className="flex-1 min-w-0">
                       <p className="font-medium text-gray-900 text-sm truncate">
-                        Session {session.session_id.slice(0, 8)}
+                        {session.title || `Session ${session.session_id.slice(0, 8)}`}
                       </p>
-                      <p className="text-xs text-gray-500 mt-0.5">
-                        {formatDate(session.created_at)}
+                      <p className="text-xs text-gray-500 mt-0.5 truncate">
+                        {session.session_id.slice(0, 8)} • {formatDate(session.created_at)}
                       </p>
                     </div>
                     {session.turn_count !== undefined && (

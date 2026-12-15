@@ -3,17 +3,8 @@ import React, { createContext, useState, useCallback, useEffect } from 'react'
 export const APIKeyContext = createContext()
 
 export function APIKeyProvider({ children }) {
-  const [apiKey, setApiKey] = useState(null)
-  const [isAuthenticated, setIsAuthenticated] = useState(false)
-
-  // Load API key from cookie on mount
-  useEffect(() => {
-    const storedKey = getCookie('apiKey')
-    if (storedKey) {
-      setApiKey(storedKey)
-      setIsAuthenticated(true)
-    }
-  }, [])
+  const [apiKey, setApiKey] = useState(() => getCookie('apiKey'))
+  const [isAuthenticated, setIsAuthenticated] = useState(() => Boolean(getCookie('apiKey')))
 
   const login = useCallback((key) => {
     setApiKey(key)
